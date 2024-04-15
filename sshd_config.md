@@ -39,6 +39,9 @@ From v7.7.2.2 on wards, following is the default location of AuthorizedKeysFile 
 
 _%programdata%/ssh/administrators_authorized_keys_
 ______
+#### [Compression](https://man.openbsd.org/sshd_config#Compression)
+Support added in v8.1.0.0
+______
 #### [ChrootDirectory](https://man.openbsd.org/sshd_config#ChrootDirectory)
 Support added in v7.7.0.0
 
@@ -77,8 +80,6 @@ AuthorizedKeysCommandUser
 AuthorizedPrincipalsCommand
 
 AuthorizedPrincipalsCommandUser
-
-Compression
 
 ExposeAuthInfo
 
