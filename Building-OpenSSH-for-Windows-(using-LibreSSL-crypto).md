@@ -2,6 +2,11 @@
   - git clone https://github.com/PowerShell/openssh-portable
   - git checkout latestw_all
 
+#### Clone Vcpkg Repository (*required as of September 2025 - see [here](https://github.com/PowerShell/openssh-portable/pull/777) for more info)
+  - git clone https://github.com/Microsoft/Vcpkg
+  - bootstrap Vcpkg with script in repo root: `./bootstrap-vcpkg.bat`
+  - integrate with Visual Studio: `./vcpkg.exe integrate install`
+
 #### Building OpenSSH for Windows Using Visual Studio [*Recommended*]
   - Download and Install Visual Studio - [latest install here](https://visualstudio.microsoft.com/downloads/). 
     - If using the Visual Studio installer, select the following:
