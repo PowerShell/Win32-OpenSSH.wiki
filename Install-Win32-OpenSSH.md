@@ -1,13 +1,13 @@
 ## Install using WinGet
 
-Starting with GitHub Release 8.9.1.0, OpenSSH Beta releases are available through [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/). 
+Starting with GitHub Release 8.9.1.0, OpenSSH Preview releases are available through [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/). 
 With WinGet installed on the machine, use the following commands:  
 * Search:  
-`winget search "openssh beta"`  
+`winget search "openssh preview"`  
 * Install:  
-`winget install "openssh beta"`  
+`winget install "openssh preview"`  
 * Uninstall:  
-`winget uninstall "openssh beta"`
+`winget uninstall "openssh preview"`
 
 note: to install/uninstall only the OpenSSH client or OpenSSH server, see https://github.com/PowerShell/Win32-OpenSSH/wiki/Install-Win32-OpenSSH-Using-MSI for args that can be passed to winget via `--override` (https://learn.microsoft.com/en-us/windows/package-manager/winget/install).
 
